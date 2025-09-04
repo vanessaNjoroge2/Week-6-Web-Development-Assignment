@@ -2,7 +2,7 @@
 ---
 
 ## 💻 Live Demo
-👉 [Click here to view the demo](https://your-username.github.io/fish-business-website/)  
+👉 [Click here to view the demo](https://vanessaNjoroge2.github.io/Week-6-Web-Development-Assignment/)  
 
 ---
 
