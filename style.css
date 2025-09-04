@@ -1,0 +1,178 @@
+/* ===== Global Styles ===== */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f8ff; /* light ocean blue background */
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Dark mode */
+.dark-mode {
+  background: #1b263b; /* deep navy blue */
+  color: #f0f8ff;
+}
+
+/* ===== Header ===== */
+header {
+  background: #0077b6; /* ocean blue */
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+header button {
+  background: #90e0ef; /* aqua */
+  border: none;
+  padding: 10px 18px;
+  font-size: 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+header button:hover {
+  background: #48cae4;
+  color: #fff;
+}
+
+/* ===== Sections ===== */
+section {
+  background: #fff;
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 700px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  margin-top: 0;
+  color: #0077b6;
+  border-bottom: 2px solid #90e0ef;
+  padding-bottom: 5px;
+}
+
+/* ===== Buttons ===== */
+button {
+  background: #0077b6;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 8px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #023e8a;
+}
+
+/* ===== Counter Display ===== */
+#orderCount {
+  font-weight: bold;
+  font-size: 20px;
+  color: #023e8a;
+}
+
+/* ===== FAQ Section ===== */
+.faq-toggle {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: #90e0ef;
+  color: #023e8a;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.faq-toggle:hover {
+  background: #48cae4;
+  color: #fff;
+}
+
+.faq-content {
+  display: none;
+  background: #caf0f8;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-left: 4px solid #0077b6;
+  border-radius: 0 6px 6px 0;
+}
+
+/* ===== Form Section ===== */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form label {
+  margin: 10px 0 5px;
+  font-weight: bold;
+  color: #023e8a;
+}
+
+form input {
+  padding: 10px;
+  border: 1px solid #90e0ef;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+form input:focus {
+  border: 1px solid #0077b6;
+  box-shadow: 0 0 6px rgba(0,119,182,0.3);
+}
+
+form button {
+  background: #0077b6;
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+form button:hover {
+  background: #023e8a;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+#formMessage {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  section {
+    padding: 15px;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+}
